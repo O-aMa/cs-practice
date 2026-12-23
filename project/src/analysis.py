@@ -64,7 +64,6 @@ def main():
             f"{y}-{m:02d}: {v:,.0f}".replace(",", " ")
             for (y, m), v in sorted(by_month.items())
         ),
-        f"Выручка в городе {best_month[0] if False else ''}",
         f"Средняя рентабельность (Profit / Sales): {average_margin(rows):.2%}",
     ]
 
